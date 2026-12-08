@@ -25,14 +25,24 @@ The full list of requirements can be found in `requirements.txt`
 
 To run the app locally:
 
-1. Create a virtual environment: `python -m venv langchain_env`
-2. Activate the virtual environment : `.\langchainenv\Scripts\activate` on Windows.
-3. Run the following command in the directory: `cd RAG_Chatabot_Langchain`
-4. Install the required dependencies `pip install -r requirements.txt`
-5. Start the app: `streamlit run RAG_app.py`
-6. In the sidebar, select the LLM provider (OpenAI, Google Generative AI or HuggingFace), choose an LLM (GPT-3.5, GPT-4, Gemini-pro or Mistral-7B-Instruct-v0.2), adjust its parameters, and insert your API keys.
-7. Create or load a Chroma vectorstore.
-8. Chat with your documents: ask questions and get 🤖 AI answers.
+1. Create and activate a virtual environment:
+   - Windows: `python -m venv .venv` then `.\.venv\Scripts\Activate.ps1`
+   - macOS/Linux: `python -m venv .venv` then `source .venv/bin/activate`
+2. Install dependencies: `python -m pip install -r requirements.txt`
+3. Start the app: `streamlit run RAG_app.py`
+4. Enter a Google Gemini API key in the sidebar. The app uses it for embeddings and chat responses.
+5. Upload a document, name the vectorstore, and select **Create Vectorstore**.
+6. Ask questions about your document in the chat.
+
+### Local screenshot demo
+
+Use the fictional sample document at `data/docs/sample_cafe_guide.txt`. Upload it in the app's **Knowledge base** section, create a vectorstore (for example, `Harborlight Demo`), then try:
+
+- What time does the cafe open on Sunday?
+- How much is a medium Maple Oat Latte?
+- Does the cafe deliver?
+
+The sample is provided as source material for the chatbot; it is not pre-indexed. Creating a vectorstore and asking questions requires your own Google Gemini API key. Keep API keys out of source control.
 
 ## Blog post <a name="blog_post"></a>
 

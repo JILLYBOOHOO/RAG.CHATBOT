@@ -1,0 +1,39 @@
+Harborlight Coffee - Sample Knowledge Base
+
+Harborlight Coffee is a fictional neighborhood cafe created as sample data for the RAG chatbot demo.
+
+Location and hours
+- Address: 18 Seabreeze Lane, Port Alder.
+- Monday to Friday: 7:00 AM to 5:00 PM.
+- Saturday and Sunday: 8:00 AM to 4:00 PM.
+- The cafe is closed on public holidays.
+- Free Wi-Fi is available for customers.
+
+Menu
+- Harbor Latte: espresso with steamed milk. Small $4.00, medium $4.75, large $5.50.
+- Maple Oat Latte: espresso, oat milk, and maple syrup. Small $5.00, medium $5.75, large $6.50.
+- Cold Brew: 12-hour steeped coffee served over ice. $4.50.
+- Hot tea: choose from black, green, or peppermint. $3.00.
+- Blueberry muffin: baked fresh each morning. $3.25.
+- Lemon loaf: a slice of lemon cake with glaze. $3.75.
+
+Dietary information
+- The Maple Oat Latte is made with oat milk and contains no dairy ingredients.
+- The Harbor Latte is made with dairy milk by default. Customers can request oat milk for an additional $0.75.
+- The blueberry muffin contains wheat, milk, and egg.
+- The lemon loaf contains wheat, milk, and egg.
+- Ask staff about ingredients and possible cross-contact before ordering if you have an allergy.
+
+Ordering and services
+- Customers can order at the counter for dine-in or takeaway.
+- Most drinks are ready in about five minutes; busy periods may take longer.
+- The cafe does not currently offer delivery or table reservations.
+- Customers may bring a reusable cup. A $0.25 discount applies to any espresso drink.
+- The cafe accepts cash and major credit cards.
+
+Example questions
+- What time does Harborlight Coffee open on Sunday?
+- How much is a medium Maple Oat Latte?
+- Which menu items contain dairy?
+- Does the cafe deliver?
+- How much can I save by bringing a reusable cup?
